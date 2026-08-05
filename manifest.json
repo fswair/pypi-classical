@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "PyPI Classic Project UI",
+  "version": "1.0.0",
+  "description": "Restores the PyPI project-page UI from before Warehouse commit b546687.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://pypi.org/project/*"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

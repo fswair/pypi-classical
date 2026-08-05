@@ -1,0 +1,396 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ * UI measurements and colors are adapted from PyPI Warehouse immediately
+ * before commit b54668765f965c9093f5252610cbb5bc7ecda188.
+ */
+
+html[data-pypi-classic-pending="true"] main#content {
+  visibility: hidden;
+}
+
+html[data-pypi-classic-ui="true"] main#content {
+  visibility: visible;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-banner {
+  padding: 50px 0;
+  background: #006dad;
+  color: #fff;
+}
+
+html[data-pypi-classic-ui="true"] .package-header {
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 30px;
+  direction: ltr;
+  text-align: left;
+}
+
+html[data-pypi-classic-ui="true"] .package-header__left {
+  width: 75%;
+  padding-right: 30px;
+}
+
+html[data-pypi-classic-ui="true"] .package-header__right {
+  width: 25%;
+  text-align: right;
+}
+
+html[data-pypi-classic-ui="true"] .package-header__name {
+  margin-top: -10px;
+  padding: 0;
+}
+
+html[data-pypi-classic-ui="true"] .package-header__pip-instructions {
+  margin: 10px 0 0;
+  padding-bottom: 0;
+}
+
+html[data-pypi-classic-ui="true"] .package-header__pip-instructions::after {
+  display: table;
+  clear: both;
+  content: "";
+}
+
+html[data-pypi-classic-ui="true"] .package-header__pip-instructions > span {
+  float: left;
+  padding: 8px;
+  border: 1px dotted rgb(255 255 255 / 40%);
+  background: rgb(0 0 0 / 15%);
+  font-family: "Source Code Pro", monospace;
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 30px;
+}
+
+html[data-pypi-classic-ui="true"] .package-header__pip-instructions > button {
+  float: left;
+  padding: 8px 15px;
+  border: 1px dotted rgb(255 255 255 / 40%);
+  border-left: 0;
+  background: rgb(0 0 0 / 15%);
+  color: #fff;
+  line-height: 30px;
+  cursor: pointer;
+}
+
+html[data-pypi-classic-ui="true"] .package-header__pip-instructions > button:hover {
+  background: rgb(0 0 0 / 20%);
+}
+
+html[data-pypi-classic-ui="true"] .package-header__date {
+  margin-top: 20px;
+  padding-bottom: 5px;
+}
+
+html[data-pypi-classic-ui="true"] .status-badge {
+  box-sizing: border-box;
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  padding: 0 12px 0 0;
+  border: 1px solid rgb(255 255 255 / 50%);
+  border-radius: 3px;
+  background: #fff;
+  color: #464646;
+  font-size: 0.9rem;
+  text-align: left;
+  text-decoration: none;
+}
+
+html[data-pypi-classic-ui="true"] .status-badge::before {
+  min-width: 40px;
+  min-height: 42px;
+  margin-right: 12px;
+  padding: 12px;
+  border-right: 1px solid rgb(255 255 255 / 40%);
+  font-family: "Font Awesome 7 Free", sans-serif;
+  font-weight: 900;
+  text-align: center;
+  content: "\f05a";
+}
+
+html[data-pypi-classic-ui="true"] .status-badge > span {
+  text-decoration: underline;
+}
+
+html[data-pypi-classic-ui="true"] .status-badge--good {
+  background: #148024;
+  color: #fff;
+}
+
+html[data-pypi-classic-ui="true"] .status-badge--good::before {
+  content: "\f00c";
+}
+
+html[data-pypi-classic-ui="true"] .status-badge--warn {
+  background: #ffdf76;
+  color: #464646;
+}
+
+html[data-pypi-classic-ui="true"] .status-badge--bad {
+  background: #d52d40;
+  color: #fff;
+}
+
+html[data-pypi-classic-ui="true"] .status-badge--warn::before,
+html[data-pypi-classic-ui="true"] .status-badge--bad::before {
+  content: "\f071";
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-summary-strip {
+  padding: 10px 0;
+  border-top: 1px solid #d3d3d3;
+  border-bottom: 1px solid #d3d3d3;
+  background: #ececec;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-summary-strip .site-container,
+html[data-pypi-classic-ui="true"] .tabs-container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1150px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 30px;
+  padding-left: 30px;
+}
+
+html[data-pypi-classic-ui="true"] .package-description {
+  min-height: 58px;
+  margin-top: -10px;
+  direction: ltr;
+}
+
+html[data-pypi-classic-ui="true"] .package-description__summary {
+  margin-top: 10px;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  margin: 30px 0;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__tabs {
+  grid-column: span 3;
+  min-width: 0;
+  padding-left: 1px;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__panel {
+  grid-column: span 9;
+  min-width: 0;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__tab {
+  display: block;
+  padding: 15px;
+  color: #006dad;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__tab:hover {
+  color: #004a77;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__tab:focus {
+  outline: 1px solid #fff;
+  box-shadow: 0 0 0 2px #006dad;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__tab--is-active,
+html[data-pypi-classic-ui="true"] .vertical-tabs__tab--is-active:hover {
+  border-color: transparent;
+  background: #006dad;
+  color: #fff;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__tab--condensed {
+  padding-top: 7.5px;
+  padding-bottom: 7.5px;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__tab--with-icon :is(.fa, .fas, .fab, .far) {
+  width: 20px;
+  margin-right: 5px;
+  font-size: 16px;
+  text-align: center;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__tab--mobile {
+  display: none;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__content {
+  margin-left: 30px;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__content:focus {
+  outline: 1px solid #006dad;
+  outline-offset: 10px;
+}
+
+html[data-pypi-classic-ui="true"] .vertical-tabs__content > .project-description {
+  display: block;
+  width: auto;
+  max-width: none;
+  padding: 0;
+}
+
+html[data-pypi-classic-ui="true"] .sidebar-section {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #d3d3d3;
+  overflow-wrap: anywhere;
+}
+
+html[data-pypi-classic-ui="true"] .sidebar-section:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+html[data-pypi-classic-ui="true"] .sidebar-section .sidebar-section__title {
+  margin-top: 0;
+  padding-top: 0;
+  font-size: 1.1rem;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-metadata-group > .sidebar-section {
+  margin: 15px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-metadata-group > .sidebar-section > .sidebar-section__title {
+  margin: 12px 0 4px;
+  font-size: 0.85rem;
+  text-transform: none;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-verification-note {
+  display: block;
+  font-style: italic;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-metadata .sidebar-section__content,
+html[data-pypi-classic-ui="true"] .pypi-classic-metadata .sidebar-section__data-block {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-metadata .sidebar-section__maintainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 0;
+  text-decoration: none;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-metadata .sidebar-section__maintainer img {
+  width: 40px;
+  height: 40px;
+}
+
+html[data-pypi-classic-ui="true"] .pypi-classic-metadata .sidebar-section__classifiers,
+html[data-pypi-classic-ui="true"] .pypi-classic-metadata .unstyled {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 800px) {
+  html[data-pypi-classic-ui="true"] .pypi-classic-banner {
+    padding: 40px 0;
+  }
+
+  html[data-pypi-classic-ui="true"] .package-header {
+    display: block;
+  }
+
+  html[data-pypi-classic-ui="true"] .package-header__left,
+  html[data-pypi-classic-ui="true"] .package-header__right {
+    width: 100%;
+    padding-right: 0;
+    text-align: left;
+  }
+
+  html[data-pypi-classic-ui="true"] .package-header__right {
+    margin-top: 15px;
+  }
+
+  html[data-pypi-classic-ui="true"] .package-header__pip-instructions > span {
+    font-size: 1.1rem;
+  }
+
+  html[data-pypi-classic-ui="true"] .package-header__date {
+    margin-top: 15px;
+    padding-bottom: 0;
+  }
+
+  html[data-pypi-classic-ui="true"] .vertical-tabs {
+    margin: 0;
+  }
+
+  html[data-pypi-classic-ui="true"] .vertical-tabs__tabs {
+    display: none;
+  }
+
+  html[data-pypi-classic-ui="true"] .vertical-tabs__panel {
+    grid-column: span 12;
+    width: 100%;
+  }
+
+  html[data-pypi-classic-ui="true"] .vertical-tabs__tab--mobile {
+    display: block;
+    border-top: 1px solid #d3d3d3;
+  }
+
+  html[data-pypi-classic-ui="true"] .vertical-tabs__list > li:last-child .vertical-tabs__tab--mobile {
+    border-bottom: 1px solid #d3d3d3;
+  }
+
+  html[data-pypi-classic-ui="true"] .vertical-tabs__content {
+    margin: 25px 10px 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  html[data-pypi-classic-ui="true"] .pypi-classic-banner {
+    padding: 25px 0;
+  }
+
+  html[data-pypi-classic-ui="true"] .package-header__pip-instructions > span {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  html[data-pypi-classic-ui="true"] .package-header,
+  html[data-pypi-classic-ui="true"] .pypi-classic-summary-strip .site-container,
+  html[data-pypi-classic-ui="true"] .tabs-container {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-pypi-classic-ui="true"] * {
+    scroll-behavior: auto !important;
+  }
+}
